@@ -1,6 +1,8 @@
 import os
 import re
 
+import utils.transport
+import utils.session
 workspace_dir = '/Volumes/My SSD/Native App/my-test-app/src/app'
 
 # 1. Update dues.tsx
